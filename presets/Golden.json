@@ -1,0 +1,101 @@
+{
+  "settings": {
+    "count": 34000,
+    "size": 1,
+    "red": 24,
+    "gold": 25,
+    "cool": 48,
+    "foil": 68,
+    "glint": 0.62,
+    "fall": 1,
+    "tumble": 1,
+    "wind": 0.28,
+    "heading": 22,
+    "turbulence": 0.75,
+    "preset": 0,
+    "tint": "#ffce8d",
+    "power": 1,
+    "azimuth": 24,
+    "beams": 0.37,
+    "haze": 0.016,
+    "exposure": 0.88,
+    "glow": 0.29,
+    "fov": 62,
+    "dof": 0.043,
+    "focus": 5,
+    "pose": 0.12,
+    "gesture": 1
+  },
+  "frames": [
+    {
+      "time": 0,
+      "yaw": -4,
+      "pitch": 5,
+      "reach": 0,
+      "gain": 0.92,
+      "angle": -13,
+      "zoom": 2
+    },
+    {
+      "time": 3.6,
+      "yaw": 0,
+      "pitch": 27,
+      "reach": 0,
+      "gain": 1,
+      "angle": -5,
+      "zoom": 0
+    },
+    {
+      "time": 6.2,
+      "yaw": 2,
+      "pitch": 49,
+      "reach": 0.06,
+      "gain": 1.18,
+      "angle": 8,
+      "zoom": -3
+    },
+    {
+      "time": 8.8,
+      "yaw": 1,
+      "pitch": 57,
+      "reach": 0.95,
+      "gain": 1.08,
+      "angle": 16,
+      "zoom": -6
+    },
+    {
+      "time": 10.4,
+      "yaw": -1,
+      "pitch": 58,
+      "reach": 1,
+      "gain": 1.1,
+      "angle": 18,
+      "zoom": -7
+    },
+    {
+      "time": 12,
+      "yaw": -2,
+      "pitch": 59,
+      "reach": 0.92,
+      "gain": 1,
+      "angle": 19,
+      "zoom": -7
+    }
+  ],
+  "pos": [
+    0,
+    1.62,
+    10.3
+  ],
+  "origin": [
+    0,
+    1.62,
+    10.3
+  ],
+  "yaw": 0,
+  "pitch": 21,
+  "auto": true,
+  "aspect": "16:9",
+  "res": "1920",
+  "fps": "30"
+}
