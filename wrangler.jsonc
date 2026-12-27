@@ -1,0 +1,14 @@
+{
+  "name": "encore-studio",
+  "compatibility_date": "2026-12-28",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}
